@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+20261202 | [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)  
 20261201 | [The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg)  
 20261130 | [Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg)  
 20261129 | [Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg)  
