@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+20261206 | [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)  
 20261204 | [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)  
 20261203 | [The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)  
 20261202 | [Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg)  
