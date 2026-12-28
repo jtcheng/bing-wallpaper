@@ -1,4 +1,5 @@
 ## Bing Wallpaper
+20261228 | [Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)](https://cn.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg)  
 20261227 | [Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)](https://cn.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg)  
 20261226 | [Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg)  
 20261225 | [Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg)  
